@@ -351,7 +351,7 @@ go test -v ./...                        # unit tests for business rules
 | Bookings are cancelled, not deleted | Keeps history | Queries must filter by status |
 
 ## Implementation explanation
-See [docs/IMPLEMENTATION_EXPLANATION.md](docs/IMPLEMENTATION_EXPLANATION.md) for how the code works.
+[docs/IMPLEMENTATION_EXPLANATION.md](docs/IMPLEMENTATION_EXPLANATION.md) explains how the code works.
 
 ## Limitations and future work
 - No user accounts or roles; the API key is a basic safeguard and read endpoints (including attendee details) are public
