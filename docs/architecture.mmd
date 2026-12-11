@@ -1,0 +1,7 @@
+flowchart LR
+    C["Client / Postman"] --> M["Gin router + middleware<br/>logging, security, rate limit"]
+    M --> H["Handler<br/>HTTP and JSON"]
+    H -->|interface| S["Service<br/>business rules, validation"]
+    S -->|interface| R["Repository<br/>Ent queries, transactions"]
+    R --> D[("PostgreSQL")]
+    S -.uses.-> Mo["Model<br/>domain types, errors"]
