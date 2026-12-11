@@ -54,12 +54,3 @@ Four tables: `venues`, `events`, `attendees`, `bookings`.
 | Record in the URL not found | Service | 404 |
 | Sold out, duplicate email, already cancelled | Service | 409 |
 | Venue, attendee or event in the body not found | Service | 422 |
-
-## 8. Questions you may be asked
-**Why Ent?** Type-safe queries generated from Go schemas.
-
-**What is a transaction?** A group of operations that all succeed or all fail.
-
-**Why both service validation and database constraints?** The service gives clear messages; the database is the last safeguard.
-
-**PUT or PATCH?** `PUT` replaces a resource; `PATCH` is used to cancel a booking because only its status changes.
