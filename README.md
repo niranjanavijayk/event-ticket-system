@@ -287,8 +287,6 @@ go test -v ./...                        # unit tests for business rules
 ```
 **Postman:** import `postman/EventTicketBooking.postman_collection.json` and run the collection in order. Each request asserts its expected status code.
 
-See the [screenshot guide](docs/SCREENSHOTS.md) for how each screenshot below is captured.
-
 ## Screenshots
 
 ### Successful requests
